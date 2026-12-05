@@ -1,0 +1,7 @@
+fastapi
+uvicorn[standard]
+python-multipart
+chromadb
+pypdf
+groq
+python-dotenv
